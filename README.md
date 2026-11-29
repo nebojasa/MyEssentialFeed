@@ -107,10 +107,27 @@ Given the customer doesn't have connectivity
 #### Retrieval error course (sad path):
 1. System delivers error.
 
-#### Expired cache course (sad path): 
+#### Expired cache course (sad path):
 1. System delivers no feed images.
 
-#### Empty cache course (sad path): 
+#### Empty cache course (sad path):
+1. System delivers no feed images.
+
+---
+### Validate Feed Cache Use Case
+
+#### Primary course:
+1. Execute "Validate cache" command with above data.
+2. System retrieves feed data from cache.
+3. System validates cache is less than seven days old.
+
+#### Retrieval error course (sad path):
+1. System deletes the cache.
+
+#### Expired cache course (sad path):
+1. System deletes the cache.
+
+#### Empty cache course (sad path):
 1. System delivers no feed images.
 
 ---
@@ -146,7 +163,7 @@ Given the customer doesn't have connectivity
 #### Retrieval error course (sad path):
 1. System deletes cache.
 
-#### Expired cache course (sad path): 
+#### Expired cache course (sad path):
 1. System deletes cache.
 
 ---
@@ -200,7 +217,7 @@ Given the customer doesn't have connectivity
 | `id`          | `UUID`              |
 | `description` | `String` (optional) |
 | `location`    | `String` (optional) |
-| `url`            | `URL`               |
+| `url`         | `URL`               |
 
 ### Payload contract
 
