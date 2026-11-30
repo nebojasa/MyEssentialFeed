@@ -24,6 +24,8 @@
 		2F9E7BF02D2F3E8E007795D1 /* URLSessionHTTPClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F9E7BEF2D2F3E8E007795D1 /* URLSessionHTTPClient.swift */; };
 		2F9E7BF92D2F45C9007795D1 /* EssentialFeed.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 080EDEF121B6DA7E00813479 /* EssentialFeed.framework */; };
 		2F9E7BFF2D308059007795D1 /* XCTestCase+MemoryLeakDetection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F9E7BED2D2F0057007795D1 /* XCTestCase+MemoryLeakDetection.swift */; };
+		2FA76F2E30BDF0F6001E3745 /* XCTestCase+FailableInsertFeedStoreSpecs.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FA76F2D30BDF0F6001E3745 /* XCTestCase+FailableInsertFeedStoreSpecs.swift */; };
+		2FA76F3030BDF1A2001E3745 /* XCTestCase+FailableDeleteFeedStoreSpecs.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FA76F2F30BDF1A2001E3745 /* XCTestCase+FailableDeleteFeedStoreSpecs.swift */; };
 		2FB151E42E6875DA00A0FAF0 /* ValidateFeedCacheUseCaseTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FB151E32E6875DA00A0FAF0 /* ValidateFeedCacheUseCaseTests.swift */; };
 		2FB845092E8683670023B5BF /* FeedCachePolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FB845082E8683670023B5BF /* FeedCachePolicy.swift */; };
 		2FB8450B2E8E9C350023B5BF /* CodableFeedStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FB8450A2E8E9C350023B5BF /* CodableFeedStoreTests.swift */; };
@@ -86,6 +88,8 @@
 		2F9E7BED2D2F0057007795D1 /* XCTestCase+MemoryLeakDetection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "XCTestCase+MemoryLeakDetection.swift"; sourceTree = "<group>"; };
 		2F9E7BEF2D2F3E8E007795D1 /* URLSessionHTTPClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = URLSessionHTTPClient.swift; sourceTree = "<group>"; };
 		2F9E7BF52D2F45C9007795D1 /* EssentialFeedAPIEndToEndTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = EssentialFeedAPIEndToEndTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		2FA76F2D30BDF0F6001E3745 /* XCTestCase+FailableInsertFeedStoreSpecs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "XCTestCase+FailableInsertFeedStoreSpecs.swift"; sourceTree = "<group>"; };
+		2FA76F2F30BDF1A2001E3745 /* XCTestCase+FailableDeleteFeedStoreSpecs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "XCTestCase+FailableDeleteFeedStoreSpecs.swift"; sourceTree = "<group>"; };
 		2FB151E32E6875DA00A0FAF0 /* ValidateFeedCacheUseCaseTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ValidateFeedCacheUseCaseTests.swift; sourceTree = "<group>"; };
 		2FB845082E8683670023B5BF /* FeedCachePolicy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedCachePolicy.swift; sourceTree = "<group>"; };
 		2FB8450A2E8E9C350023B5BF /* CodableFeedStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CodableFeedStoreTests.swift; sourceTree = "<group>"; };
@@ -99,7 +103,7 @@
 		2FFCC4CF30B5922200CC4303 /* XCTestCase+FeedStoreSpecs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "XCTestCase+FeedStoreSpecs.swift"; sourceTree = "<group>"; };
 		2FFCC4D130B5A0C700CC4303 /* CoreDataFeedStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreDataFeedStoreTests.swift; sourceTree = "<group>"; };
 		2FFCC4E830B829A300CC4303 /* EssentialFeedCacheIntegrationTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = EssentialFeedCacheIntegrationTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		2FFCC4F230B82B0600CC4303 /* EssentialFeedCacheIntegrationTests.xctestplan */ = {isa = PBXFileReference; lastKnownFileType = file; path = EssentialFeedCacheIntegrationTests.xctestplan; sourceTree = "<group>"; };
+		2FFCC4F230B82B0600CC4303 /* EssentialFeedCacheIntegrationTests.xctestplan */ = {isa = PBXFileReference; lastKnownFileType = text; path = EssentialFeedCacheIntegrationTests.xctestplan; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -202,6 +206,7 @@
 		2F030AB82D594EA4000AF972 /* Feed Cache */ = {
 			isa = PBXGroup;
 			children = (
+				2FA76F2C30BDEFC5001E3745 /* FeedStoreSpecs */,
 				2FB9CDA52E43237D000D0A61 /* Helpers */,
 				2F030AB92D594EE6000AF972 /* CasheFeedUseCaseTests.swift */,
 				2FEF20FF2E25582B00EE00C9 /* LoadFeedFromCacheUseCaseTests.swift */,
@@ -209,7 +214,6 @@
 				2FB8450A2E8E9C350023B5BF /* CodableFeedStoreTests.swift */,
 				2FFCC4D130B5A0C700CC4303 /* CoreDataFeedStoreTests.swift */,
 				2FFCC4CD30B590C600CC4303 /* FeedStoreSpecs.swift */,
-				2FFCC4CF30B5922200CC4303 /* XCTestCase+FeedStoreSpecs.swift */,
 			);
 			path = "Feed Cache";
 			sourceTree = "<group>";
@@ -242,6 +246,16 @@
 				2F0ED22E2E7701C200A6EBDD /* SharedTestHelpers.swift */,
 			);
 			path = Helpers;
+			sourceTree = "<group>";
+		};
+		2FA76F2C30BDEFC5001E3745 /* FeedStoreSpecs */ = {
+			isa = PBXGroup;
+			children = (
+				2FFCC4CF30B5922200CC4303 /* XCTestCase+FeedStoreSpecs.swift */,
+				2FA76F2D30BDF0F6001E3745 /* XCTestCase+FailableInsertFeedStoreSpecs.swift */,
+				2FA76F2F30BDF1A2001E3745 /* XCTestCase+FailableDeleteFeedStoreSpecs.swift */,
+			);
+			path = FeedStoreSpecs;
 			sourceTree = "<group>";
 		};
 		2FB9CDA52E43237D000D0A61 /* Helpers */ = {
@@ -470,10 +484,12 @@
 				2FFCC4D330B5A2B800CC4303 /* CoreDataFeedStoreTests.swift in Sources */,
 				2FFCC4D030B5922200CC4303 /* XCTestCase+FeedStoreSpecs.swift in Sources */,
 				2F0ED22D2E76FF6700A6EBDD /* FeedCacheTestHelpers.swift in Sources */,
+				2FA76F2E30BDF0F6001E3745 /* XCTestCase+FailableInsertFeedStoreSpecs.swift in Sources */,
 				2F9E7BEE2D2F0057007795D1 /* XCTestCase+MemoryLeakDetection.swift in Sources */,
 				2F42B14D2D0E3CC5004DF00C /* LoadFeedFromRemoteUseCaseTests.swift in Sources */,
 				2FB9CDA72E432393000D0A61 /* FeedStoreSpy.swift in Sources */,
 				2F030ABA2D594EE6000AF972 /* CasheFeedUseCaseTests.swift in Sources */,
+				2FA76F3030BDF1A2001E3745 /* XCTestCase+FailableDeleteFeedStoreSpecs.swift in Sources */,
 				2F0ED2302E7701CA00A6EBDD /* SharedTestHelpers.swift in Sources */,
 				2FB151E42E6875DA00A0FAF0 /* ValidateFeedCacheUseCaseTests.swift in Sources */,
 				2FEF21002E25583D00EE00C9 /* LoadFeedFromCacheUseCaseTests.swift in Sources */,
