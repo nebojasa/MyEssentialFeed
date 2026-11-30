@@ -5,7 +5,6 @@
 //  Created by Nebojša Gujaničić on 30. 11. 2026..
 //
 
-import Foundation
 import XCTest
 import EssentialFeed
 
@@ -19,6 +18,6 @@ extension FailableDeleteFeedStoreSpecs where Self: XCTestCase {
     func assertThatDeleteHasNoSideEffectsOnDeletionError(on sut: FeedStore, file: StaticString = #file, line: UInt = #line) {
         deleteCache(from: sut)
 
-        expect(sut, toRetrieve: .success(.empty), file: file, line: line)
+        expect(sut, toRetrieve: .success(.none), file: file, line: line)
     }
 }
